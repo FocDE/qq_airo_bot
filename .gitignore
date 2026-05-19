@@ -1,0 +1,10 @@
+config.json
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+bot_memory/
+*.log
+.DS_Store
+Thumbs.db

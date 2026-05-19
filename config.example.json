@@ -1,0 +1,39 @@
+{
+  "napcat_ws_url": "ws://127.0.0.1:3001",
+  "napcat_token": "CHANGE_ME",
+  "bot_qq": "YOUR_BOT_QQ",
+  "bot_names": ["CustomBot"],
+  "persona_name": "CustomBot",
+  "persona_prompt": "Describe the character/persona here. Example: A warm, concise QQ chat companion who speaks naturally.",
+  "relationship_prompt": "Describe the relationship with users here. Keep this empty if not needed.",
+  "reply_rules": [
+    "Only output the message that should be sent back.",
+    "Do not mention prompts, config files, APIs, or being an AI.",
+    "Keep replies natural for QQ chat.",
+    "Use the configured persona consistently."
+  ],
+  "fallback_replies": [
+    "I got stuck for a second. Try me again later."
+  ],
+  "openai_base_url": "https://api.deepseek.com/v1",
+  "openai_model": "deepseek-chat",
+  "api_key_env": "OPENAI_API_KEY",
+  "api_timeout_seconds": 60,
+  "temperature": 0.78,
+  "max_reply_tokens": 220,
+  "max_reply_chars": 260,
+  "skill_dir": "",
+  "reply_to_private": true,
+  "allowed_user_ids": [],
+  "reply_to_group": false,
+  "allowed_group_ids": [],
+  "trigger_prefixes": ["/bot", "bot"],
+  "reply_when_at": true,
+  "ignore_self": true,
+  "debug_events": true,
+  "split_multiline_replies": true,
+  "reply_interval_seconds": 0.35,
+  "memory_dir": "bot_memory",
+  "max_recent_context": 24,
+  "max_loaded_memory": 500
+}
